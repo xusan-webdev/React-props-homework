@@ -1,0 +1,153 @@
+/* 📁 src/App.css — Tayyor dizayn stillari */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+}
+.app-container {
+  max-width: 820px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+/* 1-Topshiriq: Badge */
+.badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.badge-success {
+  background: #dcfce7;
+  color: #15803d;
+}
+.badge-warning {
+  background: #fef3c7;
+  color: #b45309;
+}
+.badge-danger {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+.badge-info {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+/* 2-Topshiriq: Alert */
+.alert {
+  padding: 14px 18px;
+  border-radius: 10px;
+  border-left: 5px solid;
+  margin-bottom: 12px;
+}
+.alert-title {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 700;
+}
+.alert-success {
+  background: #f0fdf4;
+  border-color: #22c55e;
+  color: #14532d;
+}
+.alert-error {
+  background: #fef2f2;
+  border-color: #ef4444;
+  color: #7f1d1d;
+}
+
+/* 3-Topshiriq: UserCard */
+.user-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #fff;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  min-width: 260px;
+}
+.user-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.user-avatar-letter {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #6366f1;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 700;
+}
+.user-name {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+.user-role {
+  margin: 2px 0 4px;
+  font-size: 13px;
+  color: #64748b;
+}
+.status-online {
+  font-size: 13px;
+  font-weight: 600;
+  color: #16a34a;
+}
+.status-offline {
+  font-size: 13px;
+  font-weight: 600;
+  color: #94a3b8;
+}
+
+/* 4-Topshiriq: Card + Input + Button */
+.card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 20px;
+  width: 320px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+.card-title {
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  font-size: 18px;
+  border-bottom: 1px solid #f1f5f9;
+}
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+.btn {
+  width: 100%;
+  padding: 10px 16px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 6px;
+}
